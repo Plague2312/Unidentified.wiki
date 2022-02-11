@@ -1,13 +1,13 @@
 # **Contents**
 1. [Game Overview](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#1-game-overview)
-> 1.1 [High Concept]()
-2. [Game Features]()
-> 2.1 [Unique Selling Points]()
-3. [Game Objectives]()
-> 3.1 [Sub-Objectives]()
-4. [Premise]()
-> 4.1 [Game Setting]()  
-> 4.2 [Player's Role]()
+> 1.1 [High Concept](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#11-high-concept)
+2. [Game Features](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#2-game-features)
+> 2.1 [Unique Selling Points](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#21-unique-selling-points)
+3. [Game Objectives](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#3-game-objectives)
+> 3.1 [Sub-Objectives](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#31-sub-objectives)
+4. [Premise](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#4-premise)
+> 4.1 [Game Setting](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#41-game-setting)  
+> 4.2 [Player's Role](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#42-player's-role)
 
 # **1 Game Overview**  
 
