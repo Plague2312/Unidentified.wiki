@@ -30,7 +30,10 @@ The main objective of the game is to find a way to escape the spacecraft you wok
 While navigating the spacecraft, you have the opportunity to discover the backstory and plot about the alien race and why they are studying you. There are also collectibles that can permanently aid you.
 
 # **4 Premise**
+The alien race is investigating humans, specifically the player, for an answer regarding their history. They mysteriously use a language using the Phoenician alphabet, which the historian player recognizes. One alien writes notes to lead the player through the spacecraft. To further explore the story is up to the player while they try to escape.
 
 > ## **4.1 Game Setting**
+The game starts with the player character waking up on an alien spacecraft. They must make their way through security to escape without getting caught. 
 
 > ## **4.2 Player's Role**
+The player takes the role of the abducted historian. They must avoid the investigators, collect items, and solve puzzles to escape. They can choose which paths they will take on their way through the spacecraft.
