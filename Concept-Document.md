@@ -19,6 +19,9 @@ _What would you do if you were abducted? Once they find you, you can never escap
 # **2 Game Features**  
 
 > ## **2.1 Unique Selling Points**
+* Suspenseful Moments
+* Interesting Story
+* Difficult Puzzles
 
 # **3 Game Objectives**
 
