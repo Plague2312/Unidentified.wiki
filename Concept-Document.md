@@ -24,8 +24,10 @@ _What would you do if you were abducted? Once they find you, you can never escap
 * Difficult Puzzles
 
 # **3 Game Objectives**
+The main objective of the game is to find a way to escape the spacecraft you woke upon. The security will require you to avoid your abductors, use previously found equipment, and solve difficult puzzles to escape.
 
 > ## **3.1 Sub-Objectives**
+While navigating the spacecraft, you have the opportunity to discover the backstory and plot about the alien race and why they are studying you. There are also collectibles that can permanently aid you.
 
 # **4 Premise**
 
