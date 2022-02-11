@@ -10,6 +10,9 @@
 > 4.2 [Player's Role]()
 
 # **1 Game Overview**  
+Unidentified is a third-person puzzle game where the player takes the role of an abducted subject on an unidentified spacecraft. Their goal is to escape the spacecraft and must find their way through the investigator's security. It will include alien technology which the player must collect and use to escape.
+
+_What would you do if you were abducted? Once they find you, you can never escape!_
 
 ## **1.1 High Concept**  
 
