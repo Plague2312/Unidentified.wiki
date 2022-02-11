@@ -7,7 +7,7 @@
 > 3.1 [Sub-Objectives](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#31-sub-objectives)
 4. [Premise](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#4-premise)
 > 4.1 [Game Setting](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#41-game-setting)  
-> 4.2 [Player's Role](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#42-player's-role)
+> 4.2 [Player's Role](https://github.com/Plague2312/Unidentified/wiki/Concept-Document#42-players-role)
 
 # **1 Game Overview**  
 
